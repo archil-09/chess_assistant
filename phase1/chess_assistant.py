@@ -3,7 +3,9 @@ import random
 
 board = chess.Board()
 
+values = {
 
+}
 
 while not board.is_game_over():
     if board.turn == chess.WHITE:
@@ -17,3 +19,5 @@ while not board.is_game_over():
 
 print(board.result())
 print(board)
+
+print(board.piece_map())
