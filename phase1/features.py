@@ -5,7 +5,7 @@ def board_to_features(board):
     x=torch.zeros(768)  #why 768 initially 12 * 64 blocks
     for square , piece in board.piece_map().items():
         piece_number = piece.piece_type-1
-        if piece_number == chess.BLACK:
+        if piece.color == chess.BLACK:
             piece_number +=6
 
         x[piece_number*64+square] = 1
